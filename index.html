@@ -1,1 +1,462 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vy Bui | Supply Chain & Procurement</title>
+
+<style>
+:root {
+    --navy: #A6192E;
+    --teal: #A6192E;
+    --light: #F8F5F5;
+    --text: #333333;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: white;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--teal);
+}
+
+.hero {
+    background: var(--navy);
+    color: white;
+    padding: 90px 0;
+}
+
+.eyebrow {
+    color: #92d9cd;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h2 {
+    font-size: 26px;
+    font-weight: normal;
+    color: #e2e8f0;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #92d9cd;
+    color: var(--navy);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background: #b4eee4;
+}
+
+section {
+    padding: 65px 0;
+}
+
+.light {
+    background: var(--light);
+}
+
+.section-title {
+    color: var(--navy);
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(230px, 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: var(--navy);
+    margin-top: 8px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--teal);
+    letter-spacing: 1px;
+}
+
+.job {
+    border-left: 3px solid var(--teal);
+    padding: 5px 24px;
+    margin: 30px 0;
+}
+
+.job h3 {
+    color: var(--navy);
+    margin: 0;
+}
+
+.job-title {
+    font-weight: bold;
+    color: var(--teal);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+footer {
+    background: var(--navy);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 55px 0;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+    <nav>
+        <div class="logo">VY BUI.</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+        </div>
+    </nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+    <div class="eyebrow">
+        SUPPLY CHAIN · PROCUREMENT · ANALYTICS
+    </div>
+
+    <h1>Hi, I'm Vy Bui.</h1>
+
+    <h2>Supply Chain & Procurement Professional</h2>
+
+    <p>
+        Connecting sourcing, operations, and analytics
+        to support smarter supply chain decisions.
+    </p>
+
+    <a class="button" href="#projects">
+        Explore My Projects
+    </a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I am a supply chain and procurement professional
+        with experience in public procurement, supplier
+        management, contract administration, inventory
+        management, and reverse logistics.
+    </p>
+
+    <p>
+        I am currently pursuing a Master of Science in
+        Supply Chain Management at the University of
+        Texas at Dallas, expanding my expertise in
+        supply chain analytics and risk management.
+    </p>
+
+    <p>
+        My professional interests include strategic
+        sourcing, supply chain planning, inventory
+        optimization, and data-driven decision-making.
+    </p>
+</div>
+</section>
+
+<section class="light">
+<div class="container">
+    <h2 class="section-title">Areas of Expertise</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="tag">01 / SOURCING</span>
+            <h3>Procurement & Sourcing</h3>
+            <p>
+                Competitive bidding, supplier evaluation,
+                contract management, and purchasing.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">02 / PLANNING</span>
+            <h3>Supply Chain Planning</h3>
+            <p>
+                Academic and professional interests in
+                demand forecasting, material planning,
+                and replenishment.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">03 / OPERATIONS</span>
+            <h3>Inventory & Logistics</h3>
+            <p>
+                Inventory control, reverse logistics,
+                warehouse operations, and inventory accuracy.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">04 / ANALYTICS</span>
+            <h3>Supply Chain Analytics</h3>
+            <p>
+                Data analysis, performance reporting,
+                regression analysis, Excel, and SQL.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container">
+    <h2 class="section-title">
+        Professional Experience
+    </h2>
+
+    <div class="job">
+        <h3>Nebraska Department of Transportation</h3>
+        <div class="job-title">Procurement Specialist</div>
+
+        <p>
+            Experience in competitive solicitations,
+            contract administration, supplier relationships,
+            purchasing operations, compliance, and
+            supplier performance reporting.
+        </p>
+    </div>
+
+    <div class="job">
+        <h3>Continental – ContiTech</h3>
+        <div class="job-title">Supply Chain Co-op</div>
+
+        <p>
+            Experience in reverse logistics, inventory
+            management, SAP, returns processing,
+            and third-party logistics coordination.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<section id="projects" class="light">
+<div class="container">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="tag">ACADEMIC GROUP PROJECT</span>
+            <h3>American Eagle Markdown Analysis</h3>
+            <p>
+                Analyzing retail markdown patterns,
+                product characteristics, pricing,
+                and online size availability.
+            </p>
+            <small>Excel · Regression · Retail Analytics</small>
+        </div>
+
+        <div class="card">
+            <span class="tag">PLANNED PROJECT</span>
+            <h3>Procurement Spend Analysis</h3>
+            <p>
+                Exploring purchasing patterns,
+                supplier concentration, and
+                sourcing opportunities.
+            </p>
+            <small>Procurement · Spend Analytics</small>
+        </div>
+
+        <div class="card">
+            <span class="tag">PLANNED PROJECT</span>
+            <h3>Inventory Optimization</h3>
+            <p>
+                Evaluating inventory classification,
+                safety stock, and replenishment decisions.
+            </p>
+            <small>ABC Analysis · Inventory Planning</small>
+        </div>
+
+        <div class="card">
+            <span class="tag">PLANNED PROJECT</span>
+            <h3>Demand Forecasting</h3>
+            <p>
+                Comparing forecasting methods
+                to support supply chain planning
+                and inventory decisions.
+            </p>
+            <small>Forecasting · Demand Planning</small>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+    <h2 class="section-title">Education</h2>
+
+    <div class="job">
+        <h3>The University of Texas at Dallas</h3>
+        <p>Master of Science in Supply Chain Management</p>
+        <small>In Progress</small>
+    </div>
+
+    <div class="job">
+        <h3>University of Nebraska–Lincoln</h3>
+        <p>
+            Bachelor of Science in Business Administration
+            – Supply Chain Management
+        </p>
+    </div>
+
+</div>
+</section>
+
+<section id="skills" class="light">
+<div class="container">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <span class="skill">Microsoft Excel</span>
+        <span class="skill">SQL</span>
+        <span class="skill">SAP</span>
+        <span class="skill">Oracle JD Edwards</span>
+        <span class="skill">OnBase</span>
+        <span class="skill">Data Analysis</span>
+        <span class="skill">Supplier Management</span>
+        <span class="skill">Contract Management</span>
+        <span class="skill">Inventory Management</span>
+        <span class="skill">Reverse Logistics</span>
+    </div>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 Vy Bui | Supply Chain & Procurement</p>
+</footer>
+
+</body>
+</html>
+
